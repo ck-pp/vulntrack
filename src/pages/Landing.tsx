@@ -99,14 +99,14 @@ const styles = {
     lineHeight: 1.35,
     letterSpacing: '-0.03em',
     color: 'var(--text-primary)',
-    wordBreak: 'keep-all',
+    wordBreak: 'keep-all' as const,
   },
   subtitle: {
     fontSize: '1.25rem',
     color: 'var(--text-secondary)',
     maxWidth: '800px',
     lineHeight: 1.6,
-    wordBreak: 'keep-all',
+    wordBreak: 'keep-all' as const,
   },
   actions: {
     marginTop: '1rem',
